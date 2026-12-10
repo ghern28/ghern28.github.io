@@ -1,6 +1,6 @@
-# Gabriel Hernandez
+# ghern28
 
-Personal site for Gabriel Hernandez, published with GitHub Pages from the default branch.
+Personal site for ghern28, published with GitHub Pages from the default branch.
 
 **Live:** https://ghern28.github.io/
 
